@@ -1,5 +1,0 @@
-unzip file.zip
-rm file.zip
-git add .
-git commit -m "Upload project folders"
-git push
